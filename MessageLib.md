@@ -1,4 +1,4 @@
 # MessageLib Library
 ## Sublibraries
-* Bluetooth
+* Network
 * Message
